@@ -1,82 +1,108 @@
-# SaaS Customer Churn Prediction & Revenue Retention Analytics (SQL + Python ML)
+# European SaaS Customer Churn & Revenue-at-Risk Analytics (SQL + Python + ML)
 
-An end-to-end **Business Analytics & Machine Learning** project analysing **5,000 European B2B/B2C SaaS accounts** and **30,000 monthly usage, support, and billing records** across Ireland, the United Kingdom, the Netherlands, and Germany.
-
-The pipeline combines **relational SQL analytics** (CTEs, JOINs, cohort segmentation, window functions) with **machine learning churn scoring** (L2-Regularized Logistic Regression & Gradient Boosted Decision Stumps) to quantify **Annual Recurring Revenue (ARR) at risk** and prioritise high-ROI retention actions.
+An end-to-end **Business Analytics & Machine Learning** project analysing **12,000 European B2B SaaS accounts** across **Ireland, the United Kingdom, the Netherlands, Germany, and Luxembourg** to identify churn drivers, quantify Annual Recurring Revenue (ARR) exposure, and design a value-weighted retention strategy.
 
 ---
 
-## Executive Summary & Verified Results
+## Executive Summary
 
-| Metric | Value |
+| Metric | Verified Result |
 |---|---|
-| **Portfolio Size** | 5,000 accounts · 30,000 monthly usage records · €5.51M Total ARR |
-| **Overall Churn Rate** | **17.36%** (868 churned accounts · **€610,824 ARR lost**) |
-| **Best ML Model (Unseen 20% Test Set)** | L2 Logistic Regression — **ROC-AUC: 0.908** · Accuracy: **89.1%** |
-| **Benchmark Model** | Gradient Boosted Stumps — **ROC-AUC: 0.896** · Precision: **69.5%** |
-| **Top-20% Risk Targeting Lift** | Captures **71.3% of all churners** (**3.56× lift** over random targeting) |
-| **ARR-Weighted Retention Impact** | **€411,093 ARR at risk** in top 20% → **~€123,328/year saved** (at 30% save rate) |
+| **Portfolio Analysed** | 12,000 European B2B SaaS accounts (9,364 active, 2,636 churned) |
+| **Total Monthly Recurring Revenue (MRR)** | €1,931,164 / month |
+| **Overall Churn Rate & Lost ARR** | **21.97%** churn · **€3,531,250** annualised ARR lost |
+| **Best Predictive Model (Test Set, n = 2,400)** | **L2 Logistic Regression — 0.870 ROC-AUC** (GBDT: **0.868 ROC-AUC**) |
+| **Top-10% Risk Decile Performance** | **3.49× Lift** — captures **34.7%** of all churners within top 10% scored accounts |
+| **Active High-Risk Exposure (≥35% risk)** | 1,173 accounts representing **€739,303** expected ARR at risk |
+| **Recommended Segmented Retention ROI** | **€130,837** projected ARR saved · **€27,876** cost · **369.4% ROI** *(vs. 5.0% for unsegmented outreach)* |
 
 ---
 
-## Key Business Insights
+## Key Business Findings
 
-### 1. Contract Structure & Revenue Loss by Segment
-Monthly subscriptions churn **3× to 5× higher** than annual plans across every tier (Monthly Starter: **28.0%** vs. Annual Starter: **8.6%**; Monthly Enterprise: **11.1%** vs. Annual Enterprise: **2.2%**).
+### 1. Monthly Billing Is the #1 Structural Churn Driver (32.9% GBDT Gain Share)
+Across every tier, monthly subscribers churn **4× to 8× faster** than annual contract holders:
+* **Starter Plan:** 40.0% monthly churn (€1.43M ARR lost) vs. 10.1% annual churn.
+* **Growth Plan:** 26.1% monthly churn (€1.22M ARR lost) vs. 4.5% annual churn.
+* **Enterprise Plan:** 18.1% monthly churn (€441k ARR lost) vs. 2.2% annual churn.
 
-![Churn Rate & ARR Loss by Segment](assets/churn_by_segment.svg)
-
-### 2. Primary Drivers of Customer Churn (ML Feature Weights)
-High support ticket volume (`+0.84`), monthly billing (`+0.63`), repeated payment failures (`+0.59`), and declining active usage (`-0.50`) are the strongest predictors of cancellation. Accounts exhibiting both **high support friction and declining usage** churn at **59.95%** — nearly **10× higher** than healthy accounts (**6.10%**).
-
-![Top ML Churn Drivers](assets/feature_importance.svg)
-
-### 3. Model Performance & Financial Prioritisation
-Rather than targeting customers solely by churn probability, accounts are ranked by **Expected ARR Loss (`P(churn) × Annual Revenue`)**. Targeting the top 20% highest revenue-at-risk accounts focuses Customer Success effort on **€411k in annualised revenue**.
-
-![ROC Curve & Revenue Impact](assets/revenue_at_risk_roc.svg)
+![Churn by Contract Type and Plan Tier](outputs/01_churn_by_contract_and_tier.svg)
 
 ---
 
-## Strategic Business Recommendations
-1. **Annual Plan Migration Incentives:** Offer a 15% annual-upgrade discount to Monthly Pro accounts with 6+ months tenure — targeting the single largest source of lost ARR (€228,096/yr).
-2. **Proactive Customer Success Alerts:** Trigger automated account-manager outreach whenever a customer logs **≥4 support tickets** alongside a **≥20% drop in active days** (the 60% churn cohort).
-3. **Automated Billing Recovery (Dunning):** Introduce smart payment retry schedules and card-expiry reminders to address payment failures (`+0.59` churn driver).
+### 2. European Market Exposure (Active MRR vs. Churn Rate)
+* **Luxembourg (20.7%)** and the **Netherlands (21.0%)** outperform the 22.0% European portfolio average.
+* **Ireland (22.6%)**, **Germany (22.5%)**, and the **United Kingdom (22.2%)** account for over **€2.48M** in combined annualised lost ARR, making them the priority markets for annual-contract migration incentives.
+
+![European Market Performance](outputs/02_country_mrr_churn.svg)
 
 ---
 
-## Project Architecture
+### 3. Machine Learning Churn Prediction & Actionable Drivers
+Two models were trained and evaluated on a stratified 80/20 split (`n_train = 9,600`, `n_test = 2,400`):
+
+| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC | Top-10% Lift |
+|---|---|---|---|---|---|---|
+| **L2 Logistic Regression** *(Production)* | **83.7%** | 65.5% | **54.3%** | **0.593** | **0.870** | **3.49×** |
+| **Gradient Boosted Trees (Depth-2)** | 83.4% | **67.9%** | 46.1% | 0.549 | 0.868 | 3.47× |
+
+**Top Predictive Signals:**
+1. **Monthly Contract (32.9%)**
+2. **30-Day Login Change % (17.0%)** — sudden engagement drops precede cancellation.
+3. **Payment Failures in Last 12m (13.5%)** — involuntary churn & billing friction.
+4. **Support Tickets in Last 90d (9.3%)** — unresolved service issues.
+
+![ML Churn Drivers and ROC Comparison](outputs/03_ml_drivers_and_roc.svg)
+
+---
+
+### 4. Why Value-Weighted Retention Beats Blanket Outreach (369% vs. 5% ROI)
+A critical business takeaway from scoring all **9,364 active accounts**:
+* **Naive Blanket Outreach:** Calling all 1,173 high-risk accounts at €150/account (€175,950 cost) yields only **5.0% ROI** because low-MRR Starter accounts cost nearly as much to save as they generate.
+* **Recommended Value-Weighted Strategy:**
+  1. **High-Touch Customer Success (€150/account)** focused strictly on the **Top 100 Highest Expected-ARR-at-Risk accounts** (€199,415 expected ARR at risk → €49,854 projected ARR saved → **232.4% ROI**).
+  2. **Automated Digital Retention Flows (€12/account)** (billing retry + annual-switch discount email) for the remaining 1,073 high-risk accounts.
+  * **Combined Business Impact:** **€130,837** projected ARR recovered on **€27,876** total spend = **€102,961 net benefit (369.4% ROI)**.
+
+An exportable action queue for the Customer Success team is generated in [`outputs/priority_retention_list.csv`](outputs/priority_retention_list.csv), tagging each top-100 account with a specific recommended intervention.
+
+---
+
+## Repository Structure
 
 ```text
 saas-churn-revenue-analytics/
-├── sql/
-│   └── business_analysis.sql      # Production SQL suite (CTEs, JOINs, Window Functions, ML feature query)
-├── src/
-│   ├── generate_data.py           # Builds relational SQLite DB (5,000 customers, 30,000 usage rows)
-│   └── churn_analytics.py         # SQL feature extraction, ML training/evaluation, SVG chart export
 ├── data/
-│   └── saas_business.db           # SQLite relational database
-├── assets/                        # Generated executive SVG visualisations
-└── reports/
-    └── metrics_summary.json       # Verified KPIs, model metrics, and revenue impact
+│   ├── saas_customers.csv           # 12,000 European B2B SaaS accounts (reproducible simulated dataset)
+│   └── saas_customers.db            # SQLite database for SQL analysis
+├── sql/
+│   └── business_analysis.sql        # 6 SQL queries (CTEs, Window Functions, Cohort & Market KPIs)
+├── src/
+│   ├── generate_data.py             # Reproducible European SaaS data generator + SQLite loader
+│   └── train_and_analyze.py         # SQL runner, NumPy ML models, ROI sizing & SVG chart generator
+├── outputs/
+│   ├── 01_churn_by_contract_and_tier.svg
+│   ├── 02_country_mrr_churn.svg
+│   ├── 03_ml_drivers_and_roc.svg
+│   ├── priority_retention_list.csv  # Top 100 at-risk accounts ranked by Expected ARR at Risk
+│   ├── summary_metrics.json         # Verified model & ROI summary
+│   └── sql_results/                 # CSV exports of all 6 SQL queries
+├── requirements.txt
+└── README.md
 ```
+
+---
 
 ## How to Run Locally
 
 ```bash
-# 1. Generate the relational SQLite database (5,000 accounts, 30,000 records)
+pip install -r requirements.txt
 python3 src/generate_data.py
-
-# 2. Run the SQL analytics suite directly via sqlite3
-sqlite3 -header -column data/saas_business.db < sql/business_analysis.sql
-
-# 3. Train ML models, evaluate holdout performance, and regenerate charts & JSON report
-python3 src/churn_analytics.py
+python3 src/train_and_analyze.py
 ```
 
-*Requires only Python 3.9+ and `numpy` (SQLite is included in the Python standard library).*
+*Note: The dataset is a realistic, reproducible synthetic simulation (`seed=42`) designed to mirror European B2B SaaS subscription dynamics without exposing proprietary company data.*
 
 ---
 
-**Author:** Efe Altındağ — BSc (Hons) Computer Science, UWE Bristol  
-**Contact:** `efe.altindag@gmail.com` · [LinkedIn](https://linkedin.com/in/efe-altindag)
+**Author:** Efe Altındağ — BSc (Hons) Computer Science, University of the West of England (UWE Bristol)

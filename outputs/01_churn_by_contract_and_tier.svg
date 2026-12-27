@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }</style>
+<text x="45" y="36" font-size="19.5" font-weight="700" fill="#1b365d">Monthly Contracts Drive 4x–8x Higher Churn Across All Tiers</text>
+<text x="45" y="57" font-size="12.5" fill="#64748b">European B2B SaaS Base (n = 12,000) | Churn Rate (%) &amp; Lost ARR (EUR)</text>
+<rect x="615" y="46" width="14" height="14" rx="2" fill="#e05a47"/>
+<text x="635" y="57" font-size="12" font-weight="600" fill="#334155">Monthly Contract</text>
+<rect x="752" y="46" width="14" height="14" rx="2" fill="#1b365d"/>
+<text x="772" y="57" font-size="12" font-weight="600" fill="#334155">Annual Contract</text>
+<line x1="80" y1="385.0" x2="855" y2="385.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="389.0" text-anchor="end" font-size="11.5" fill="#64748b">0%</text>
+<line x1="80" y1="320.6" x2="855" y2="320.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="324.6" text-anchor="end" font-size="11.5" fill="#64748b">10%</text>
+<line x1="80" y1="256.1" x2="855" y2="256.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="260.1" text-anchor="end" font-size="11.5" fill="#64748b">20%</text>
+<line x1="80" y1="191.7" x2="855" y2="191.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="195.7" text-anchor="end" font-size="11.5" fill="#64748b">30%</text>
+<line x1="80" y1="127.2" x2="855" y2="127.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="131.2" text-anchor="end" font-size="11.5" fill="#64748b">40%</text>
+<rect x="122.2" y="127.4" width="78" height="257.6" rx="4" fill="#e05a47"/>
+<text x="161.2" y="109.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e05a47">40.0%</text>
+<text x="161.2" y="123.4" text-anchor="middle" font-size="10.5" fill="#64748b">€1,425k ARR lost</text>
+<rect x="218.2" y="320.0" width="78" height="65.0" rx="4" fill="#1b365d"/>
+<text x="257.2" y="302.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1b365d">10.1%</text>
+<text x="257.2" y="316.0" text-anchor="middle" font-size="10.5" fill="#64748b">€111k ARR lost</text>
+<text x="209.2" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Starter Plan</text>
+<rect x="380.5" y="216.9" width="78" height="168.1" rx="4" fill="#e05a47"/>
+<text x="419.5" y="198.9" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e05a47">26.1%</text>
+<text x="419.5" y="212.9" text-anchor="middle" font-size="10.5" fill="#64748b">€1,222k ARR lost</text>
+<rect x="476.5" y="355.9" width="78" height="29.1" rx="4" fill="#1b365d"/>
+<text x="515.5" y="337.9" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1b365d">4.5%</text>
+<text x="515.5" y="351.9" text-anchor="middle" font-size="10.5" fill="#64748b">€163k ARR lost</text>
+<text x="467.5" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Growth Plan</text>
+<rect x="638.8" y="268.2" width="78" height="116.8" rx="4" fill="#e05a47"/>
+<text x="677.8" y="250.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e05a47">18.1%</text>
+<text x="677.8" y="264.2" text-anchor="middle" font-size="10.5" fill="#64748b">€441k ARR lost</text>
+<rect x="734.8" y="370.8" width="78" height="14.2" rx="4" fill="#1b365d"/>
+<text x="773.8" y="352.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1b365d">2.2%</text>
+<text x="773.8" y="366.8" text-anchor="middle" font-size="10.5" fill="#64748b">€169k ARR lost</text>
+<text x="725.8" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Enterprise Plan</text>
+<line x1="80" y1="385" x2="855" y2="385" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="45" y="446" font-size="11" fill="#64748b">Source: SQLite Business Analysis (sql/business_analysis.sql — Query 3) | Author: Efe Altindag</text>
+</svg>

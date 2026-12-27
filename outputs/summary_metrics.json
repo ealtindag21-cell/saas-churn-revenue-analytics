@@ -1,0 +1,178 @@
+{
+  "executive_kpi": {
+    "total_customers": 12000,
+    "active_customers": 9364,
+    "churned_customers": 2636,
+    "churn_rate_pct": 21.97,
+    "total_mrr_eur": 1931164.05,
+    "churned_mrr_eur": 294270.85,
+    "churned_arr_eur": 3531250.2
+  },
+  "country_breakdown": [
+    {
+      "country": "United Kingdom",
+      "customers": 3276,
+      "churn_rate_pct": 22.25,
+      "avg_mrr_eur": 160.67,
+      "active_mrr_eur": 447045.0,
+      "lost_arr_eur": 951594.6
+    },
+    {
+      "country": "Ireland",
+      "customers": 2747,
+      "churn_rate_pct": 22.57,
+      "avg_mrr_eur": 159.41,
+      "active_mrr_eur": 368260.3,
+      "lost_arr_eur": 835525.8
+    },
+    {
+      "country": "Netherlands",
+      "customers": 2376,
+      "churn_rate_pct": 21.04,
+      "avg_mrr_eur": 161.96,
+      "active_mrr_eur": 326806.65,
+      "lost_arr_eur": 696048.6
+    },
+    {
+      "country": "Germany",
+      "customers": 2353,
+      "churn_rate_pct": 22.48,
+      "avg_mrr_eur": 162.4,
+      "active_mrr_eur": 324651.9,
+      "lost_arr_eur": 689806.8
+    },
+    {
+      "country": "Luxembourg",
+      "customers": 1248,
+      "churn_rate_pct": 20.67,
+      "avg_mrr_eur": 160.24,
+      "active_mrr_eur": 170129.35,
+      "lost_arr_eur": 358274.4
+    }
+  ],
+  "plan_contract_matrix": [
+    {
+      "plan_tier": "Starter",
+      "contract_type": "Monthly",
+      "customers": 4211,
+      "churn_rate_pct": 39.97,
+      "segment_mrr_eur": 296639.0,
+      "lost_arr_eur": 1425324.0
+    },
+    {
+      "plan_tier": "Growth",
+      "contract_type": "Monthly",
+      "customers": 2316,
+      "churn_rate_pct": 26.08,
+      "segment_mrr_eur": 392994.0,
+      "lost_arr_eur": 1222392.0
+    },
+    {
+      "plan_tier": "Enterprise",
+      "contract_type": "Monthly",
+      "customers": 386,
+      "churn_rate_pct": 18.13,
+      "segment_mrr_eur": 202344.0,
+      "lost_arr_eur": 440640.0
+    },
+    {
+      "plan_tier": "Starter",
+      "contract_type": "Annual",
+      "customers": 1487,
+      "churn_rate_pct": 10.09,
+      "segment_mrr_eur": 88028.55,
+      "lost_arr_eur": 111078.0
+    },
+    {
+      "plan_tier": "Growth",
+      "contract_type": "Annual",
+      "customers": 2153,
+      "churn_rate_pct": 4.51,
+      "segment_mrr_eur": 310476.95,
+      "lost_arr_eur": 163026.6
+    },
+    {
+      "plan_tier": "Enterprise",
+      "contract_type": "Annual",
+      "customers": 1447,
+      "churn_rate_pct": 2.21,
+      "segment_mrr_eur": 640681.55,
+      "lost_arr_eur": 168789.6
+    }
+  ],
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.8366,
+      "precision": 0.6545,
+      "recall": 0.5427,
+      "f1_score": 0.5934,
+      "roc_auc": 0.8697,
+      "top_decile_churn_rate_pct": 76.6,
+      "top_decile_lift": 3.49,
+      "top_decile_capture_pct": 34.7,
+      "confusion_matrix": {
+        "tp": 286,
+        "fp": 151,
+        "fn": 241,
+        "tn": 1721
+      }
+    },
+    "gradient_boosted_trees": {
+      "accuracy": 0.8337,
+      "precision": 0.6788,
+      "recall": 0.4611,
+      "f1_score": 0.5492,
+      "roc_auc": 0.8677,
+      "top_decile_churn_rate_pct": 76.2,
+      "top_decile_lift": 3.47,
+      "top_decile_capture_pct": 34.5,
+      "confusion_matrix": {
+        "tp": 243,
+        "fp": 115,
+        "fn": 284,
+        "tn": 1757
+      }
+    },
+    "selected_production_model": "L2 Logistic Regression"
+  },
+  "top_churn_drivers": [
+    {
+      "feature": "Monthly Contract",
+      "importance_pct": 32.9
+    },
+    {
+      "feature": "30d Login Change (%)",
+      "importance_pct": 17.0
+    },
+    {
+      "feature": "Payment Failures (12m)",
+      "importance_pct": 13.5
+    },
+    {
+      "feature": "Support Tickets (90d)",
+      "importance_pct": 9.3
+    },
+    {
+      "feature": "Tenure (Months)",
+      "importance_pct": 8.8
+    },
+    {
+      "feature": "Starter Plan",
+      "importance_pct": 6.1
+    }
+  ],
+  "retention_roi": {
+    "active_customers_scored": 9364,
+    "high_risk_accounts_ge_35pct": 1173,
+    "high_risk_expected_arr_eur": 739302.95,
+    "top_100_expected_arr_risk_eur": 199415.12,
+    "naive_blanket_roi_pct": 5.0,
+    "top_100_high_touch_saved_eur": 49853.78,
+    "top_100_high_touch_cost_eur": 15000.0,
+    "top_100_high_touch_roi_pct": 232.4,
+    "segmented_total_saved_arr_eur": 130836.95,
+    "segmented_total_cost_eur": 27876.0,
+    "segmented_net_benefit_eur": 102960.95,
+    "segmented_total_roi_pct": 369.4
+  }
+}

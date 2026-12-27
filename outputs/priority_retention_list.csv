@@ -1,0 +1,101 @@
+customer_id,country,plan_tier,contract_type,monthly_fee_eur,annual_value_eur,churn_probability_pct,expected_arr_at_risk_eur,support_tickets_90d,payment_failures_12m,login_change_30d_pct,recommended_action
+EU-11621,Germany,Enterprise,Monthly,549.0,6588.0,67.7,4459.67,1,3,-20.8,Automated Billing Recovery + CS Check-in
+EU-06771,Netherlands,Enterprise,Monthly,619.0,7428.0,59.8,4443.03,3,0,-38.7,Priority Senior Support Escalation
+EU-03386,Ireland,Enterprise,Monthly,499.0,5988.0,70.0,4189.19,5,0,-46.8,Priority Senior Support Escalation
+EU-05328,Ireland,Enterprise,Monthly,499.0,5988.0,61.2,3665.31,2,1,-38.4,Automated Billing Recovery + CS Check-in
+EU-02479,Luxembourg,Enterprise,Monthly,519.0,6228.0,55.0,3426.11,2,2,-15.3,Automated Billing Recovery + CS Check-in
+EU-04082,Ireland,Enterprise,Monthly,499.0,5988.0,55.0,3295.5,3,2,33.9,Automated Billing Recovery + CS Check-in
+EU-10628,Germany,Enterprise,Monthly,549.0,6588.0,48.9,3223.26,1,1,-40.3,Automated Billing Recovery + CS Check-in
+EU-10153,United Kingdom,Enterprise,Monthly,519.0,6228.0,49.9,3106.9,3,0,-62.9,Priority Senior Support Escalation
+EU-00218,Germany,Enterprise,Monthly,499.0,5988.0,51.5,3082.6,2,0,-39.0,Annual Contract Migration Incentive (15% Off)
+EU-02123,United Kingdom,Enterprise,Monthly,499.0,5988.0,49.5,2966.59,2,0,-38.0,Annual Contract Migration Incentive (15% Off)
+EU-04749,Ireland,Enterprise,Monthly,619.0,7428.0,39.9,2964.07,2,1,-51.9,Automated Billing Recovery + CS Check-in
+EU-03066,United Kingdom,Enterprise,Monthly,499.0,5988.0,49.5,2963.34,4,0,-44.6,Priority Senior Support Escalation
+EU-08179,Germany,Enterprise,Monthly,619.0,7428.0,39.3,2916.11,0,1,-58.6,Automated Billing Recovery + CS Check-in
+EU-09439,United Kingdom,Growth,Monthly,269.0,3228.0,90.0,2903.65,4,1,-32.2,Automated Billing Recovery + CS Check-in
+EU-01986,Germany,Enterprise,Monthly,549.0,6588.0,43.4,2860.88,3,0,-3.0,Priority Senior Support Escalation
+EU-10729,Netherlands,Enterprise,Monthly,499.0,5988.0,43.7,2618.97,3,0,-19.3,Priority Senior Support Escalation
+EU-05593,Ireland,Enterprise,Monthly,519.0,6228.0,41.0,2554.21,3,0,0.5,Priority Senior Support Escalation
+EU-09211,Netherlands,Enterprise,Monthly,499.0,5988.0,42.4,2541.46,4,0,31.3,Priority Senior Support Escalation
+EU-04948,United Kingdom,Enterprise,Monthly,549.0,6588.0,37.8,2489.63,1,0,-40.4,Annual Contract Migration Incentive (15% Off)
+EU-02130,Germany,Enterprise,Monthly,549.0,6588.0,37.8,2487.41,2,0,-40.4,Annual Contract Migration Incentive (15% Off)
+EU-02315,Ireland,Enterprise,Monthly,619.0,7428.0,32.8,2434.34,3,0,3.0,Priority Senior Support Escalation
+EU-06713,Netherlands,Enterprise,Monthly,499.0,5988.0,38.0,2273.56,3,0,-13.0,Priority Senior Support Escalation
+EU-02080,Netherlands,Enterprise,Monthly,549.0,6588.0,34.5,2271.89,2,0,-83.5,Annual Contract Migration Incentive (15% Off)
+EU-06596,Germany,Enterprise,Monthly,499.0,5988.0,37.6,2250.84,1,1,-39.8,Automated Billing Recovery + CS Check-in
+EU-10860,Ireland,Growth,Monthly,269.0,3228.0,68.2,2201.69,2,0,-35.0,Annual Contract Migration Incentive (15% Off)
+EU-01142,Ireland,Growth,Monthly,199.0,2388.0,91.2,2178.14,6,2,-29.7,Automated Billing Recovery + CS Check-in
+EU-07355,Ireland,Enterprise,Monthly,619.0,7428.0,28.7,2135.07,2,1,-25.9,Automated Billing Recovery + CS Check-in
+EU-00126,Ireland,Growth,Monthly,269.0,3228.0,65.8,2125.53,2,2,-12.5,Automated Billing Recovery + CS Check-in
+EU-08715,Luxembourg,Enterprise,Monthly,499.0,5988.0,34.5,2064.98,2,1,-28.9,Automated Billing Recovery + CS Check-in
+EU-08901,Germany,Enterprise,Annual,441.15,5293.8,38.8,2051.69,3,3,-25.3,Automated Billing Recovery + CS Check-in
+EU-11995,Germany,Growth,Monthly,199.0,2388.0,83.2,1986.84,2,3,-45.1,Automated Billing Recovery + CS Check-in
+EU-01190,United Kingdom,Enterprise,Monthly,519.0,6228.0,31.6,1966.35,1,1,-45.0,Automated Billing Recovery + CS Check-in
+EU-03678,Luxembourg,Enterprise,Monthly,549.0,6588.0,29.8,1965.67,2,0,-46.0,Annual Contract Migration Incentive (15% Off)
+EU-00243,Germany,Enterprise,Annual,424.15,5089.8,38.6,1964.79,4,2,-40.7,Automated Billing Recovery + CS Check-in
+EU-08653,Netherlands,Enterprise,Monthly,499.0,5988.0,32.4,1937.87,2,1,-22.6,Automated Billing Recovery + CS Check-in
+EU-03773,Ireland,Enterprise,Monthly,519.0,6228.0,31.0,1928.42,4,0,-1.4,Priority Senior Support Escalation
+EU-04721,Germany,Growth,Monthly,199.0,2388.0,79.5,1897.59,1,1,-63.3,Automated Billing Recovery + CS Check-in
+EU-06149,United Kingdom,Growth,Monthly,269.0,3228.0,58.0,1872.93,0,1,-32.9,Automated Billing Recovery + CS Check-in
+EU-00613,Ireland,Enterprise,Annual,441.15,5293.8,35.3,1867.73,2,3,-45.9,Automated Billing Recovery + CS Check-in
+EU-10436,Germany,Growth,Monthly,269.0,3228.0,57.8,1864.48,1,2,-16.2,Automated Billing Recovery + CS Check-in
+EU-08405,Netherlands,Starter,Monthly,169.0,2028.0,91.5,1856.61,3,1,-34.7,Automated Billing Recovery + CS Check-in
+EU-09194,Germany,Enterprise,Monthly,499.0,5988.0,30.9,1849.26,2,0,-55.4,Annual Contract Migration Incentive (15% Off)
+EU-10190,United Kingdom,Starter,Monthly,169.0,2028.0,91.0,1845.56,3,3,10.8,Automated Billing Recovery + CS Check-in
+EU-11235,Germany,Enterprise,Annual,441.15,5293.8,34.8,1840.75,5,0,-45.0,Priority Senior Support Escalation
+EU-01320,United Kingdom,Growth,Monthly,169.0,2028.0,90.0,1824.71,5,1,-22.7,Automated Billing Recovery + CS Check-in
+EU-08430,United Kingdom,Growth,Monthly,269.0,3228.0,56.1,1810.84,0,3,-20.2,Automated Billing Recovery + CS Check-in
+EU-10699,Ireland,Starter,Monthly,169.0,2028.0,88.8,1800.75,4,3,28.3,Automated Billing Recovery + CS Check-in
+EU-06351,Germany,Starter,Monthly,169.0,2028.0,88.7,1799.15,0,2,-50.7,Automated Billing Recovery + CS Check-in
+EU-02732,United Kingdom,Growth,Monthly,169.0,2028.0,88.5,1795.57,1,3,-21.1,Automated Billing Recovery + CS Check-in
+EU-08141,Netherlands,Enterprise,Monthly,499.0,5988.0,29.8,1787.12,2,0,-86.3,Annual Contract Migration Incentive (15% Off)
+EU-08567,Luxembourg,Enterprise,Annual,466.65,5599.8,31.3,1754.58,4,2,-13.2,Automated Billing Recovery + CS Check-in
+EU-10622,Germany,Enterprise,Monthly,549.0,6588.0,26.3,1730.04,1,2,-19.9,Automated Billing Recovery + CS Check-in
+EU-08518,United Kingdom,Enterprise,Monthly,549.0,6588.0,26.2,1722.87,1,0,-55.5,Annual Contract Migration Incentive (15% Off)
+EU-09959,Netherlands,Enterprise,Monthly,519.0,6228.0,27.5,1712.37,1,2,-8.2,Automated Billing Recovery + CS Check-in
+EU-09707,United Kingdom,Enterprise,Monthly,549.0,6588.0,25.7,1690.67,3,0,-10.3,Priority Senior Support Escalation
+EU-07667,United Kingdom,Enterprise,Monthly,499.0,5988.0,28.1,1680.54,2,0,-39.0,Annual Contract Migration Incentive (15% Off)
+EU-01892,Germany,Starter,Monthly,169.0,2028.0,82.2,1666.72,3,2,-21.2,Automated Billing Recovery + CS Check-in
+EU-02515,Netherlands,Enterprise,Monthly,619.0,7428.0,22.0,1636.19,1,1,-15.1,Automated Billing Recovery + CS Check-in
+EU-03867,Ireland,Enterprise,Monthly,619.0,7428.0,21.8,1617.45,1,1,2.9,Automated Billing Recovery + CS Check-in
+EU-02981,United Kingdom,Growth,Monthly,169.0,2028.0,79.7,1617.3,1,1,-23.2,Automated Billing Recovery + CS Check-in
+EU-02484,United Kingdom,Enterprise,Monthly,519.0,6228.0,25.9,1615.68,0,1,12.0,Automated Billing Recovery + CS Check-in
+EU-08047,Germany,Growth,Monthly,269.0,3228.0,49.9,1609.99,6,0,5.6,Priority Senior Support Escalation
+EU-04013,Luxembourg,Starter,Monthly,169.0,2028.0,79.2,1605.78,4,2,-21.7,Automated Billing Recovery + CS Check-in
+EU-04570,Germany,Enterprise,Monthly,619.0,7428.0,21.5,1595.58,5,0,-29.6,Priority Senior Support Escalation
+EU-08820,Luxembourg,Enterprise,Annual,526.15,6313.8,25.2,1590.46,3,3,-30.7,Automated Billing Recovery + CS Check-in
+EU-00294,Ireland,Enterprise,Monthly,619.0,7428.0,21.4,1586.29,2,0,-32.1,Annual Contract Migration Incentive (15% Off)
+EU-11915,Netherlands,Growth,Monthly,169.0,2028.0,77.7,1576.24,0,3,-46.3,Automated Billing Recovery + CS Check-in
+EU-09679,Ireland,Growth,Monthly,149.0,1788.0,88.1,1574.4,2,2,-40.0,Automated Billing Recovery + CS Check-in
+EU-10559,United Kingdom,Starter,Monthly,169.0,2028.0,77.6,1573.63,0,1,-29.3,Automated Billing Recovery + CS Check-in
+EU-07658,Ireland,Starter,Monthly,169.0,2028.0,77.2,1566.23,3,1,-7.2,Automated Billing Recovery + CS Check-in
+EU-00808,Netherlands,Growth,Monthly,149.0,1788.0,87.3,1561.01,3,2,-21.4,Automated Billing Recovery + CS Check-in
+EU-00749,Netherlands,Enterprise,Annual,424.15,5089.8,30.2,1534.93,2,1,-46.0,Automated Billing Recovery + CS Check-in
+EU-06561,United Kingdom,Enterprise,Monthly,549.0,6588.0,23.2,1531.12,3,0,17.6,Priority Senior Support Escalation
+EU-10409,Netherlands,Growth,Monthly,169.0,2028.0,75.4,1529.04,4,1,-7.8,Automated Billing Recovery + CS Check-in
+EU-08618,Netherlands,Growth,Monthly,169.0,2028.0,74.6,1512.34,7,1,-14.7,Automated Billing Recovery + CS Check-in
+EU-08991,Luxembourg,Enterprise,Monthly,499.0,5988.0,25.2,1507.07,4,0,-41.6,Priority Senior Support Escalation
+EU-09586,United Kingdom,Starter,Monthly,169.0,2028.0,74.1,1503.64,2,0,-47.5,Annual Contract Migration Incentive (15% Off)
+EU-08163,Germany,Enterprise,Monthly,619.0,7428.0,20.2,1501.22,5,0,15.2,Priority Senior Support Escalation
+EU-00166,Ireland,Enterprise,Monthly,499.0,5988.0,25.0,1495.09,0,0,-72.3,Annual Contract Migration Incentive (15% Off)
+EU-09837,United Kingdom,Starter,Monthly,169.0,2028.0,73.5,1489.75,2,2,-2.2,Automated Billing Recovery + CS Check-in
+EU-07475,United Kingdom,Enterprise,Monthly,619.0,7428.0,20.0,1485.71,0,0,-48.1,Annual Contract Migration Incentive (15% Off)
+EU-08731,Netherlands,Enterprise,Monthly,499.0,5988.0,24.7,1478.31,1,1,-30.0,Automated Billing Recovery + CS Check-in
+EU-04345,Netherlands,Growth,Monthly,199.0,2388.0,61.9,1477.52,4,2,4.9,Automated Billing Recovery + CS Check-in
+EU-02793,Luxembourg,Growth,Monthly,199.0,2388.0,61.9,1477.05,2,0,-72.7,Annual Contract Migration Incentive (15% Off)
+EU-06874,Germany,Enterprise,Monthly,619.0,7428.0,19.9,1475.54,2,0,-28.0,Annual Contract Migration Incentive (15% Off)
+EU-09133,Germany,Enterprise,Annual,424.15,5089.8,29.0,1475.12,1,3,-44.0,Automated Billing Recovery + CS Check-in
+EU-08734,United Kingdom,Growth,Monthly,149.0,1788.0,82.2,1468.89,2,1,-25.9,Automated Billing Recovery + CS Check-in
+EU-05344,Germany,Starter,Monthly,169.0,2028.0,72.1,1462.32,2,0,-43.8,Annual Contract Migration Incentive (15% Off)
+EU-06001,Germany,Enterprise,Monthly,619.0,7428.0,19.6,1453.61,2,2,46.7,Automated Billing Recovery + CS Check-in
+EU-10710,Netherlands,Enterprise,Annual,466.65,5599.8,25.8,1444.86,2,3,-25.3,Automated Billing Recovery + CS Check-in
+EU-07327,Ireland,Growth,Monthly,149.0,1788.0,80.2,1433.5,2,0,-64.6,Annual Contract Migration Incentive (15% Off)
+EU-09294,Netherlands,Starter,Monthly,169.0,2028.0,70.6,1431.11,1,0,-80.6,Annual Contract Migration Incentive (15% Off)
+EU-01218,Germany,Growth,Monthly,269.0,3228.0,44.3,1429.01,2,2,-11.3,Automated Billing Recovery + CS Check-in
+EU-08278,Ireland,Enterprise,Annual,424.15,5089.8,28.0,1425.02,3,3,-13.5,Automated Billing Recovery + CS Check-in
+EU-02601,Germany,Growth,Monthly,149.0,1788.0,79.6,1422.61,2,2,6.1,Automated Billing Recovery + CS Check-in
+EU-09428,United Kingdom,Enterprise,Annual,424.15,5089.8,27.9,1419.88,2,0,-55.6,Executive Value Review & Onboarding Refresh
+EU-11759,Ireland,Growth,Monthly,269.0,3228.0,44.0,1419.28,2,0,-38.7,Annual Contract Migration Incentive (15% Off)
+EU-06528,Netherlands,Enterprise,Monthly,499.0,5988.0,23.7,1418.77,3,0,-13.1,Priority Senior Support Escalation
+EU-11112,Ireland,Growth,Monthly,269.0,3228.0,43.7,1410.33,2,0,-30.0,Annual Contract Migration Incentive (15% Off)
+EU-11425,Netherlands,Growth,Monthly,269.0,3228.0,43.7,1409.85,2,0,-35.7,Annual Contract Migration Incentive (15% Off)

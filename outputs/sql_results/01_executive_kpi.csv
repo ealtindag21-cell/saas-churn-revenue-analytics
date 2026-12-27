@@ -1,0 +1,2 @@
+total_customers,active_customers,churned_customers,churn_rate_pct,total_mrr_eur,churned_mrr_eur,churned_arr_eur
+12000,9364,2636,21.97,1931164.05,294270.85,3531250.2

@@ -1,0 +1,32 @@
+customer_id,country,plan_tier,contract_type,annual_value_eur,login_change_30d_pct,support_tickets_90d,payment_failures_12m,country_value_rank
+EU-04570,Germany,Enterprise,Monthly,7428.0,-29.6,5,0,1
+EU-08163,Germany,Enterprise,Monthly,7428.0,15.2,5,0,1
+EU-06001,Germany,Enterprise,Monthly,7428.0,46.7,2,2,3
+EU-06874,Germany,Enterprise,Monthly,7428.0,-28.0,2,0,3
+EU-05332,Germany,Enterprise,Monthly,7428.0,-49.2,0,0,5
+EU-08179,Germany,Enterprise,Monthly,7428.0,-58.6,0,1,5
+EU-02315,Ireland,Enterprise,Monthly,7428.0,3.0,3,0,1
+EU-00294,Ireland,Enterprise,Monthly,7428.0,-32.1,2,0,2
+EU-04749,Ireland,Enterprise,Monthly,7428.0,-51.9,2,1,2
+EU-07355,Ireland,Enterprise,Monthly,7428.0,-25.9,2,1,2
+EU-01440,Ireland,Enterprise,Monthly,7428.0,19.0,1,1,5
+EU-03867,Ireland,Enterprise,Monthly,7428.0,2.9,1,1,5
+EU-08906,Ireland,Enterprise,Monthly,7428.0,-50.7,1,0,5
+EU-03678,Luxembourg,Enterprise,Monthly,6588.0,-46.0,2,0,1
+EU-03732,Luxembourg,Enterprise,Monthly,6588.0,5.5,1,1,2
+EU-02571,Luxembourg,Enterprise,Monthly,6588.0,-47.6,0,0,3
+EU-03574,Luxembourg,Enterprise,Annual,6313.8,-14.7,3,0,4
+EU-04406,Luxembourg,Enterprise,Annual,6313.8,-19.0,3,0,4
+EU-08820,Luxembourg,Enterprise,Annual,6313.8,-30.7,3,3,4
+EU-10241,Luxembourg,Enterprise,Annual,6313.8,41.0,3,0,4
+EU-06771,Netherlands,Enterprise,Monthly,7428.0,-38.7,3,0,1
+EU-02515,Netherlands,Enterprise,Monthly,7428.0,-15.1,1,1,2
+EU-09424,Netherlands,Enterprise,Monthly,6588.0,21.2,5,0,3
+EU-02065,Netherlands,Enterprise,Monthly,6588.0,7.3,4,0,4
+EU-08283,Netherlands,Enterprise,Monthly,6588.0,-18.3,3,0,5
+EU-00484,United Kingdom,Enterprise,Monthly,7428.0,-32.7,3,0,1
+EU-09689,United Kingdom,Enterprise,Monthly,7428.0,37.0,3,2,1
+EU-07475,United Kingdom,Enterprise,Monthly,7428.0,-48.1,0,0,3
+EU-06561,United Kingdom,Enterprise,Monthly,6588.0,17.6,3,0,4
+EU-07324,United Kingdom,Enterprise,Monthly,6588.0,-16.3,3,0,4
+EU-09707,United Kingdom,Enterprise,Monthly,6588.0,-10.3,3,0,4

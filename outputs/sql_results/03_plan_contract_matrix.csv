@@ -1,0 +1,7 @@
+plan_tier,contract_type,customers,churn_rate_pct,segment_mrr_eur,lost_arr_eur
+Starter,Monthly,4211,39.97,296639.0,1425324.0
+Growth,Monthly,2316,26.08,392994.0,1222392.0
+Enterprise,Monthly,386,18.13,202344.0,440640.0
+Starter,Annual,1487,10.09,88028.55,111078.0
+Growth,Annual,2153,4.51,310476.95,163026.6
+Enterprise,Annual,1447,2.21,640681.55,168789.6

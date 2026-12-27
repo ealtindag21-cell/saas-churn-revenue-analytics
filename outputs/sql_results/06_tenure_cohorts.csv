@@ -1,0 +1,6 @@
+tenure_cohort,customers,churn_rate_pct,avg_mrr_eur
+01. 1-3 Months (New),1396,39.18,132.87
+02. 4-6 Months,1606,35.24,136.85
+03. 7-12 Months,2962,26.47,151.52
+04. 13-24 Months,3824,16.21,170.97
+05. 25+ Months (Mature),2212,5.38,191.36

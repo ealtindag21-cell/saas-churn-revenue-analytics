@@ -1,0 +1,6 @@
+country,customers,churn_rate_pct,avg_mrr_eur,active_mrr_eur,lost_arr_eur
+United Kingdom,3276,22.25,160.67,447045.0,951594.6
+Ireland,2747,22.57,159.41,368260.3,835525.8
+Netherlands,2376,21.04,161.96,326806.65,696048.6
+Germany,2353,22.48,162.4,324651.9,689806.8
+Luxembourg,1248,20.67,160.24,170129.35,358274.4

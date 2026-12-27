@@ -1,0 +1,9 @@
+ticket_band,payment_status,customers,churn_rate_pct,avg_nps
+5+ Tickets,1+ Payment Failures,53,49.06,3.42
+3-4 Tickets,1+ Payment Failures,548,47.99,4.71
+5+ Tickets,No Payment Failure,200,43.5,3.67
+1-2 Tickets,1+ Payment Failures,1733,33.7,5.78
+3-4 Tickets,No Payment Failure,1766,29.05,4.82
+0 Tickets,1+ Payment Failures,612,24.18,6.52
+1-2 Tickets,No Payment Failure,5246,15.76,5.76
+0 Tickets,No Payment Failure,1842,10.21,6.57
