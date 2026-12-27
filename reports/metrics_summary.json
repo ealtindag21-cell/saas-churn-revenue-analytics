@@ -1,0 +1,156 @@
+{
+  "kpis": {
+    "total_customers": 5000,
+    "active_customers": 4132,
+    "churned_customers": 868,
+    "overall_churn_rate_pct": 17.36,
+    "total_mrr_eur": 459100.0,
+    "lost_mrr_eur": 50902.0,
+    "lost_arr_eur": 610824.0,
+    "total_arr_eur": 5509200.0
+  },
+  "segments": [
+    {
+      "contract_type": "Monthly",
+      "plan_tier": "Starter",
+      "accounts": 1937,
+      "churned_accounts": 543,
+      "churn_rate_pct": 28.03,
+      "lost_arr_eur": 188964.0
+    },
+    {
+      "contract_type": "Monthly",
+      "plan_tier": "Pro",
+      "accounts": 966,
+      "churned_accounts": 192,
+      "churn_rate_pct": 19.88,
+      "lost_arr_eur": 228096.0
+    },
+    {
+      "contract_type": "Monthly",
+      "plan_tier": "Enterprise",
+      "accounts": 180,
+      "churned_accounts": 20,
+      "churn_rate_pct": 11.11,
+      "lost_arr_eur": 71760.0
+    },
+    {
+      "contract_type": "Annual",
+      "plan_tier": "Starter",
+      "accounts": 533,
+      "churned_accounts": 46,
+      "churn_rate_pct": 8.63,
+      "lost_arr_eur": 16008.0
+    },
+    {
+      "contract_type": "Annual",
+      "plan_tier": "Pro",
+      "accounts": 879,
+      "churned_accounts": 56,
+      "churn_rate_pct": 6.37,
+      "lost_arr_eur": 66528.0
+    },
+    {
+      "contract_type": "Annual",
+      "plan_tier": "Enterprise",
+      "accounts": 505,
+      "churned_accounts": 11,
+      "churn_rate_pct": 2.18,
+      "lost_arr_eur": 39468.0
+    }
+  ],
+  "cohorts": [
+    {
+      "segment": "High Friction & Declining Usage",
+      "accounts": 372,
+      "churn_rate_pct": 59.95,
+      "lost_arr_eur": 139284.0
+    },
+    {
+      "segment": "High Support Tickets Only",
+      "accounts": 1763,
+      "churn_rate_pct": 26.15,
+      "lost_arr_eur": 371628.0
+    },
+    {
+      "segment": "Declining Usage Only",
+      "accounts": 158,
+      "churn_rate_pct": 12.03,
+      "lost_arr_eur": 9132.0
+    },
+    {
+      "segment": "Healthy Engagement",
+      "accounts": 2707,
+      "churn_rate_pct": 6.1,
+      "lost_arr_eur": 90780.0
+    }
+  ],
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.8911,
+      "precision": 0.6923,
+      "recall": 0.6724,
+      "f1_score": 0.6822,
+      "tp": 117,
+      "fp": 52,
+      "fn": 57,
+      "tn": 775,
+      "roc_auc": 0.9079
+    },
+    "gradient_boosted_stumps": {
+      "accuracy": 0.8851,
+      "precision": 0.6954,
+      "recall": 0.6034,
+      "f1_score": 0.6462,
+      "tp": 105,
+      "fp": 46,
+      "fn": 69,
+      "tn": 781,
+      "roc_auc": 0.8961
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "Support Tickets (6m)",
+      "standardized_weight": 0.84
+    },
+    {
+      "feature": "Monthly Contract",
+      "standardized_weight": 0.633
+    },
+    {
+      "feature": "Payment Failures (6m)",
+      "standardized_weight": 0.59
+    },
+    {
+      "feature": "Recent Active Days",
+      "standardized_weight": -0.504
+    },
+    {
+      "feature": "Tenure (Months)",
+      "standardized_weight": -0.267
+    },
+    {
+      "feature": "Usage Drop Ratio",
+      "standardized_weight": 0.196
+    },
+    {
+      "feature": "Avg Features Used",
+      "standardized_weight": -0.171
+    },
+    {
+      "feature": "Enterprise Plan",
+      "standardized_weight": -0.096
+    },
+    {
+      "feature": "Pro Plan",
+      "standardized_weight": -0.01
+    }
+  ],
+  "business_impact": {
+    "top20_churn_capture_pct": 71.3,
+    "top20_lift_x": 3.56,
+    "full_base_top20_arr_at_risk_eur": 411092.75,
+    "estimated_saved_arr_30pct_eur": 123327.83
+  }
+}
